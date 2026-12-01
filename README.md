@@ -1,6 +1,6 @@
 # 🛵 Delivery (Android nativo)
 
-App de delivery para Android, feito em **Java** com **Firebase**. 🚧 **Em desenvolvimento**: por enquanto estão prontas as telas de **login** e **cadastro de usuário**.
+App de delivery para Android, feito em **Java** com **Firebase**. 🚧 **Em desenvolvimento**: por enquanto funciona o **cadastro de usuário** (Firebase Auth); a tela de **login** existe só no layout.
 
 <!-- Prints: adicionar imagens em docs/prints/ e descomentar
 <p align="center">
@@ -10,14 +10,15 @@ App de delivery para Android, feito em **Java** com **Firebase**. 🚧 **Em dese
 -->
 
 ## ✨ Funcionalidades
-- [x] Tela de login
-- [x] Tela de cadastro de usuário
+- [x] Cadastro de usuário com e-mail e senha (Firebase Auth)
+- [ ] Salvar nome e foto do usuário (Firestore e Storage já estão nas dependências)
+- [ ] Login (o layout existe; falta ligar o botão Entrar ao Firebase Auth)
 - [ ] Cardápio e carrinho
 - [ ] Pedidos
 
 ## 🛠️ Tecnologias
 - **Java**, Android SDK 35 (mínimo: Android 7.0 / API 24)
-- **Firebase:** Authentication, Cloud Firestore e Storage
+- **Firebase:** Authentication (em uso); Cloud Firestore e Storage (nas dependências, ainda não usados)
 - **Material Components**, ConstraintLayout e CircleImageView
 - Gradle com Kotlin DSL e version catalog
 
